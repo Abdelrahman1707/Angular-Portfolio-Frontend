@@ -1,0 +1,38 @@
+<!-- <nav>
+    <div class="logo">PORT<span>FOLIO</span></div>
+    <ul>
+        <li><a routerLink="/home" fragment="home">Home</a></li>
+        <li><a routerLink="/home" fragment="about">About</a></li>
+        <li><a routerLink="/home" fragment="skills">Skills</a></li>
+        <li><a routerLink="/home" fragment="projects">Projects</a></li>
+        <li><a routerLink="/home" fragment="contact">Contact</a></li>
+    </ul>
+</nav> -->
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>
+            {{ userData()?.heroTitle }}
+        </h1>
+
+        <p>
+            {{ userData()?.heroDescription }}
+        </p>
+
+        <div class="btn-group">
+            <a routerLink="/projects" class="btn">View Projects</a>
+            <a routerLink="/contact" class="btn btn-secondary">Hire Me</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img [src]="userData()?.portfolioImage || 'https://media.licdn.com/dms/image/v2/D4D03AQGylIxPfYnxZw/profile-displayphoto-crop_800_800/B4DZwljHbVKMAQ-/0/1770156489421?e=1773878400&v=beta&t=qtaOVYANEr55ffRNVHFaCtPTbOPwq3Lr5HWypdoyNm8'"
+            alt="Profile Picture">
+    </div>
+</section>
+
+<!-- Sub-pages included for scrolling content -->
+<app-about></app-about>
+<app-skills></app-skills>
+<app-projects></app-projects>
+<app-contact></app-contact>

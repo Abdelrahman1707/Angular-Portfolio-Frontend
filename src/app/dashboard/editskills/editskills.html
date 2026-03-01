@@ -1,0 +1,18 @@
+<h1 class="page-title">Edit Skills</h1>
+
+<div class="admin-form">
+  <label>Add Skill</label>
+  <input type="text" [(ngModel)]="newSkillName" placeholder="React / Node.js / MongoDB" />
+
+  <button type="button" (click)="addSkill()">Add Skill</button>
+
+  <div class="skill-preview" style="margin-top: 1.5rem;">
+    @for (skill of skills; track skill._id || $index) {
+    <span class="skill-badge" (click)="removeSkill(skill._id)" style="cursor: pointer;" title="Click to remove">
+      {{ skill.name }} ✖
+    </span>
+    } @empty {
+    <p>No skills added yet.</p>
+    }
+  </div>
+</div>

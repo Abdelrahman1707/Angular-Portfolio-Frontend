@@ -1,0 +1,47 @@
+.page-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #8b5cf6;
+}
+
+.admin-form {
+  max-width: 600px;
+}
+
+.admin-form label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+.admin-form input {
+  width: 100%;
+  padding: 14px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.admin-form input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 10px rgba(139,92,246,0.25);
+}
+
+.admin-form button {
+  margin-top: 30px;
+  padding: 14px 25px;
+  background: #8b5cf6;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.admin-form button:hover {
+  background: #6d28d9;
+}

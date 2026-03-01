@@ -1,0 +1,29 @@
+<div class="admin-layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Portfolio Admin</h2>
+    <div style="padding: 10px 0; font-size: 13px;">
+      Status:
+      <span [style.color]="isConnected() ? '#10b981' : '#ef4444'">
+        {{ isConnected() ? '● Connected' : '○ Disconnected' }}
+      </span>
+    </div>
+
+    <ul>
+      <li routerLink="summary" routerLinkActive="active">Summary</li>
+      <li routerLink="edithome" routerLinkActive="active">Edit Home</li>
+      <li routerLink="editabout" routerLinkActive="active">Edit About</li>
+      <li routerLink="editskills" routerLinkActive="active">Edit Skills</li>
+      <li routerLink="editprojects" routerLinkActive="active">Edit Projects</li>
+      <li routerLink="editcontact" routerLinkActive="active">Edit Contact</li>
+      <li routerLink="messages" routerLinkActive="active">Messages</li>
+    </ul>
+  </aside>
+
+  <!-- Dynamic Content -->
+  <div class="admin-content">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>

@@ -1,0 +1,23 @@
+<h1 class="page-title">Edit Home Section</h1>
+
+<form class="admin-form" (ngSubmit)="saveChanges()">
+  <label>Hero Title</label>
+  <input type="text" name="heroTitle" [(ngModel)]="heroTitle" placeholder="Building Digital Experiences..." />
+
+  <label>Hero Description</label>
+  <textarea rows="4" name="heroDescription" [(ngModel)]="heroDescription" placeholder="Short description..."></textarea>
+
+  <label>Profile Image URL</label>
+  <input type="text" name="portfolioImage" [(ngModel)]="portfolioImage" placeholder="assets/images/profile.jpg" />
+
+  <!-- Image Preview -->
+  <div class="image-preview" style="margin-top: 15px; text-align: center;">
+    <p style="font-size: 0.8rem; color: #8b5cf6; margin-bottom: 5px;">Image Preview (Must be a direct image link)</p>
+    <img
+      [src]="portfolioImage || 'https://media.licdn.com/dms/image/v2/D4D03AQGylIxPfYnxZw/profile-displayphoto-crop_800_800/B4DZwljHbVKMAQ-/0/1770156489421?e=1773878400&v=beta&t=qtaOVYANEr55ffRNVHFaCtPTbOPwq3Lr5HWypdoyNm8'"
+      alt="Preview"
+      style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 3px solid #8b5cf6; background: #222;" />
+  </div>
+
+  <button type="submit" style="margin-top: 20px;">Save Changes</button>
+</form>

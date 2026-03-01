@@ -1,0 +1,9 @@
+<h1 class="page-title">Edit About Section</h1>
+
+<form class="admin-form" (ngSubmit)="saveChanges()">
+  <label>About Me</label>
+  <textarea rows="6" name="aboutMe" [(ngModel)]="aboutMe"
+    placeholder="I'm a passionate Full Stack Developer..."></textarea>
+
+  <button type="submit">Save Changes</button>
+</form>

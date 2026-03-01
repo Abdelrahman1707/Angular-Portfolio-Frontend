@@ -1,0 +1,39 @@
+<h1 class="page-title">Received Messages</h1>
+
+<div class="messages-container">
+
+    <div class="messages-list">
+        @for (msg of messages; track msg._id) {
+        <div class="message-item" [class.active]="selectedMessage?._id === msg._id" (click)="selectMessage(msg)">
+            <div class="message-meta">
+                <strong>{{ msg.name }}</strong>
+                <span>{{ msg.createdAt | date:'short' }}</span>
+            </div>
+            <p class="truncate">{{ msg.message }}</p>
+            <button class="delete-btn" (click)="deleteMessage(msg._id, $event)">✖</button>
+        </div>
+        } @empty {
+        <p>No messages yet.</p>
+        }
+    </div>
+
+    <div class="message-detail">
+        @if (selectedMessage) {
+        <div class="detail-card">
+            <div class="detail-header">
+                <h2>From: {{ selectedMessage.name }}</h2>
+                <p>Email: <a [href]="'mailto:' + selectedMessage.email">{{ selectedMessage.email }}</a></p>
+                <p class="date">{{ selectedMessage.createdAt | date:'fullDate' }}</p>
+            </div>
+            <div class="detail-body">
+                {{ selectedMessage.message }}
+            </div>
+        </div>
+        } @else {
+        <div class="empty-state">
+            <p>Select a message to read its content</p>
+        </div>
+        }
+    </div>
+
+</div>

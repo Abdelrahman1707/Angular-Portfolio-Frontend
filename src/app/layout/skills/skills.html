@@ -1,0 +1,30 @@
+<section class="skills-page" id="skills">
+
+  <div class="skills-header">
+    <h1>My Skills</h1>
+    <p>
+      Mastering the modern web stack to create exceptional digital experiences.
+    </p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h2>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+        Tech Stack
+      </h2>
+      <div class="skill-items">
+        @for (skill of skills(); track skill._id || $index) {
+        <span>{{ skill.name }}</span>
+        } @empty {
+        <span>No skills available yet.</span>
+        }
+      </div>
+    </div>
+  </div>
+
+</section>

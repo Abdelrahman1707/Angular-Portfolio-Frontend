@@ -1,0 +1,17 @@
+<h1 class="page-title">Edit Contact Info</h1>
+
+<form class="admin-form" (ngSubmit)="saveChanges()">
+  <label>Email</label>
+  <input type="email" name="email" [(ngModel)]="email" />
+
+  <label>Phone</label>
+  <input type="text" name="phone" [(ngModel)]="phone" />
+
+  <label>LinkedIn URL</label>
+  <input type="text" name="linkedIn" [(ngModel)]="linkedIn" />
+
+  <label>GitHub URL</label>
+  <input type="text" name="github" [(ngModel)]="github" />
+
+  <button type="submit">Save Changes</button>
+</form>
